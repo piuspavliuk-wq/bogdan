@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bogdan Pavluk - Your Ultimate Workout App</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/Untitled(1).png">
+    <link rel="shortcut icon" type="image/png" href="img/Untitled(1).png">
+    <link rel="apple-touch-icon" href="img/Untitled(1).png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <h1>Bogdan Pavluk</h1>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Side - Text Content -->
+            <div class="content-left">
+                <div class="hero-text">
+                    <h2 class="headline">
+                        Build MUSCLE<br>
+                        Burn Fat. Get to<br>
+                        your <span class="accent">BEST SHAPE</span>
+                    </h2>
+                    <p class="subheadline">
+                        Transform your body with our proven workout programs. Check out my results below.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Before/After Section -->
+            <div class="before-after-section">
+                <h3 class="section-title">My Transformation Results</h3>
+                <div class="transformation-container">
+                    <div class="before-after-item">
+                        <div class="image-container">
+                            <img src="img/2025-10-01 21.03.58.jpg" alt="Before transformation" class="transformation-image">
+                            <div class="image-label">BEFORE</div>
+                        </div>
+                    </div>
+                    <div class="arrow-container">
+                        <div class="arrow">→</div>
+                        <div class="arrow-text">1 YEAR</div>
+                    </div>
+                    <div class="before-after-item">
+                        <div class="image-container">
+                            <img src="img/IMG_4236.PNG" alt="After transformation" class="transformation-image">
+                            <div class="image-label">AFTER</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="results-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">+15kg</div>
+                        <div class="stat-label">Muscle Mass</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">-8%</div>
+                        <div class="stat-label">Body Fat</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">1</div>
+                        <div class="stat-label">Year</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side - Empty for now -->
+            <div class="content-right">
+                <!-- This space is intentionally left empty -->
+            </div>
+        </main>
+
+        <!-- Centered Signup Form -->
+        <div class="centered-form-container">
+            <div class="signup-section">
+                <h3>Get Your FREE Workout Program Now</h3>
+                <p class="form-description">Join hundreds who've transformed their bodies with this proven programs</p>
+                <form id="signupForm" class="signup-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="location" name="location" required>
+                            <option value="">Where do you train?</option>
+                            <option value="home">🏠 Home</option>
+                            <option value="gym">🏋️ Gym</option>
+                            <option value="outdoor">🌳 Outdoor</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="cta-button">Get My FREE Program</button>
+                </form>
+                <div id="message" class="message"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
